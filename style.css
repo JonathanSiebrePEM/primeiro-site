@@ -1,0 +1,12 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: rgb(136, 12, 12);
+    color: rgb(8, 8, 8);
+    margin: 10px;
+    text-align: center;
+}
